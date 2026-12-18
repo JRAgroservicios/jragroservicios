@@ -97,10 +97,10 @@
       
       <nav class="nav" aria-label="Navegación principal">
         <a href="#inicio" class="nav__link active">Inicio</a>
+        <a href="#biopm" class="nav__link">Productos</a>
+        <a href="#maquinaria" class="nav__link">Maquinaria</a>
         <a href="#servicios" class="nav__link">Servicios</a>
         <a href="#drones" class="nav__link">Drones</a>
-        <a href="#productos" class="nav__link">Productos</a>
-        <a href="#maquinaria" class="nav__link">Maquinaria</a>
         <a href="#repuestos" class="nav__link">Repuestos</a>
         <a href="#hacienda" class="nav__link">Hacienda</a>
         <a href="#contacto" class="nav__link">Contacto</a>
@@ -127,10 +127,10 @@
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
     </button>
     <a href="#inicio" class="mobile-nav__link" data-mobile-link>Inicio</a>
-    <a href="#servicios" class="mobile-nav__link" data-mobile-link>Servicios</a>
-    <a href="#drones" class="mobile-nav__link" data-mobile-link>Drones</a>
-    <a href="#productos" class="mobile-nav__link" data-mobile-link>Productos</a>
-    <a href="#maquinaria" class="mobile-nav__link" data-mobile-link>Maquinaria</a>
+        <a href="#biopm" class="mobile-nav__link" data-mobile-link>Productos</a>
+        <a href="#maquinaria" class="mobile-nav__link" data-mobile-link>Maquinaria</a>
+        <a href="#servicios" class="mobile-nav__link" data-mobile-link>Servicios</a>
+        <a href="#drones" class="mobile-nav__link" data-mobile-link>Drones</a>
     <a href="#repuestos" class="mobile-nav__link" data-mobile-link>Repuestos</a>
     <a href="#hacienda" class="mobile-nav__link" data-mobile-link>Hacienda</a>
     <a href="#contacto" class="mobile-nav__link" data-mobile-link>Contacto</a>
@@ -143,44 +143,232 @@
   </div>
 
   <!-- ==================== HERO ==================== -->
-  <section class="hero" id="inicio">
-    <div class="hero__pattern"></div>
-    <div class="hero__content">
-      <div class="hero__text">
-        <div class="hero__badge">Distribuidor Oficial Tractores Agro Chery en San Luis</div>
-        <h1 class="hero__title">Soluciones<br>para el <em>campo</em></h1>
-        <p class="hero__subtitle">
-          Semillas, fertilizantes, maquinaria agrícola, servicios de siembra y forraje, repuestos y hacienda. Todo lo que tu campo necesita, en un solo lugar.
-        </p>
-        <div class="hero__actions">
-          <a href="https://wa.link/vapsor" target="_blank" rel="noopener noreferrer" class="btn btn--primary">
-            <svg viewBox="0 0 24 24" fill="currentColor" style="width:18px;height:18px;display:inline"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-            Contactanos ahora
-          </a>
-          <a href="#servicios" class="btn btn--outline">Ver servicios</a>
+<style>
+  #inicio.jr-portada{scroll-margin-top:90px;padding:112px 0 32px;background:var(--color-surface-2);color:var(--color-text)}
+  .jr-portada__inner{max-width:1240px;margin:auto;padding:0 24px}
+  .jr-portada__intro{text-align:center;margin-bottom:22px}
+  .jr-portada__eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--color-primary);font-weight:800;margin:0 auto 8px}
+  .jr-portada__intro h1{font-family:var(--font-display);font-size:clamp(30px,4vw,48px);line-height:1.06;margin:0 auto 10px;letter-spacing:-.025em}
+  .jr-portada__intro p{color:var(--color-text-muted);font-size:clamp(14px,1.7vw,18px);line-height:1.35;margin:0 auto}
+  .jr-portada__grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+  .jr-portada__card{font:inherit;text-align:left;text-decoration:none;color:var(--color-text);border:1px solid var(--color-border);border-radius:15px;background:var(--color-surface);overflow:hidden;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);min-width:0;min-height:170px;grid-column:span 1;cursor:pointer;transition:transform .15s,box-shadow .15s}
+  .jr-portada__card:hover,.jr-portada__card:focus-visible{transform:translateY(-3px);box-shadow:0 8px 24px #0002;outline-offset:3px}
+  .jr-portada__card--top{grid-column:span 1;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);min-height:170px}
+  .jr-portada__photo{height:178px;background:#edf1f1;display:flex;align-items:center;justify-content:center;overflow:hidden;padding:4px}
+  .jr-portada__photo img{width:100%;height:100%;max-height:100%;min-width:0;min-height:0;object-fit:contain;display:block}
+  .jr-portada__card--top .jr-portada__photo{height:178px;min-height:178px;max-height:178px}
+  .jr-portada__card--seed .jr-portada__photo img{object-fit:contain;object-position:center}
+  .jr-portada__bioimages{display:flex;gap:6px;align-items:center;justify-content:center;width:100%;height:100%;max-height:174px;padding:5px}
+  .jr-portada__bioimages img{width:48%;height:100%;object-fit:contain}
+  .jr-portada__label{font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--color-text-muted);font-weight:800}
+  .jr-portada__text{display:flex;flex-direction:column;gap:5px;padding:12px 14px;flex:1;justify-content:center}
+  .jr-portada__text h2{font-family:var(--font-display);font-size:clamp(16px,1.9vw,23px);line-height:1.12;margin:0;letter-spacing:-.02em}
+  .jr-portada__text p{font-size:13px;color:var(--color-text-muted);line-height:1.25;margin:0}
+  .jr-portada__cta{font-size:12px;font-weight:800;color:var(--color-primary);margin-top:3px}
+  .jr-portada__mobilelinks,.jr-portada__mobile-contact{display:none}
+  @media(max-width:800px){
+    #inicio.jr-portada{padding:86px 0 24px}
+    .jr-portada__mobilelinks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;margin:0 0 18px}
+    .jr-portada__mobilelinks a{display:flex;min-height:34px;align-items:center;justify-content:center;text-align:center;padding:3px;border:1px solid var(--color-border);border-radius:7px;color:var(--color-text);text-decoration:none;background:var(--color-surface);font-size:11px;font-weight:700;line-height:1.2}
+    .jr-portada__mobilelinks a:focus-visible,.jr-portada__mobilelinks a:hover{border-color:var(--color-primary);color:var(--color-primary)}
+    .jr-portada__mobile-contact{display:inline-flex;margin:10px auto 0;text-decoration:none;font-size:13px;font-weight:800;color:#fff;background:#18884b;border-radius:9px;padding:8px 15px}
+    body.jr-portada-en-vista .floating-wa{display:none}
+    .jr-portada__inner{padding:0 14px}
+    .jr-portada__intro{margin-bottom:14px}
+    .jr-portada__intro h1{font-size:30px;margin-bottom:8px}
+    .jr-portada__intro p{font-size:14px}
+    .jr-portada__grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+    .jr-portada__card,.jr-portada__card--top{grid-column:span 1;display:flex;flex-direction:column;min-height:0}
+    .jr-portada__photo,.jr-portada__card--top .jr-portada__photo{height:94px;min-height:94px;max-height:94px}
+    .jr-portada__photo img,.jr-portada__bioimages img{max-height:86px}
+    .jr-portada__bioimages{height:86px;max-height:86px;padding:3px;gap:3px}
+    .jr-portada__text{padding:9px 10px;gap:3px;justify-content:flex-start}
+    .jr-portada__text h2{font-size:16px}
+    .jr-portada__text p{font-size:11px}
+    .jr-portada__card:not(.jr-portada__card--top) .jr-portada__text p{display:none}
+    .jr-portada__label{font-size:9px}
+    .jr-portada__cta{font-size:11px}
+  }
+</style>
+<section class="jr-portada" id="inicio" aria-labelledby="portada-titulo">
+  <div class="jr-portada__inner">
+        <nav class="jr-portada__mobilelinks" aria-label="Accesos rápidos">
+      <a href="#inicio">Inicio</a><a href="#biopm">Productos</a><a href="#maquinaria">Maquinaria</a><a href="#servicios">Servicios</a>
+      <a href="#drones">Drones</a><a href="#repuestos">Repuestos</a><a href="#hacienda">Hacienda</a><a href="#contacto">Contacto</a>
+    </nav>
+    <div class="jr-portada__intro">
+      <p class="jr-portada__eyebrow">JR Agroservicios · Tilisarao, San Luis</p>
+      <h1 id="portada-titulo">Insumos y maquinaria para tu campo</h1>
+      <p>Nutrición vegetal, semillas, palas cargadoras y tractores. Consultanos por modelos y disponibilidad.</p>
+      <a class="jr-portada__mobile-contact" href="https://wa.link/vapsor" target="_blank" rel="noopener noreferrer">Consultanos por WhatsApp</a>
+    </div>
+    <div class="jr-portada__grid">
+      <a href="#biopm" class="jr-portada__card jr-portada__card--top">
+        <div class="jr-portada__photo" style="background:#f6f9fc"><div class="jr-portada__bioimages"><img src="./assets/biopm-start-pro-ficha.jpg" alt="Ficha técnica Start Pro" decoding="async" fetchpriority="high"><img src="./assets/biopm-integral-pro.jpg" alt="Bidón Integral Pro" decoding="async" fetchpriority="high"></div></div>
+        <div class="jr-portada__text"><span class="jr-portada__label">Nutrición vegetal</span><h2>BIOpm</h2><p>Start Pro e Integral Pro</p><span class="jr-portada__cta">Ver productos →</span></div>
+      </a>
+      <a href="#semillas-caverzasi" class="jr-portada__card jr-portada__card--top jr-portada__card--seed">
+        <div class="jr-portada__photo"><img src="./assets/portada-semillas-caverzasi.jpg" alt="Sorgo Gigante Boliviano AGRI 002E y Panicum coloratum Klein Verde de Caverzasi Ortín" decoding="async" fetchpriority="high"></div>
+        <div class="jr-portada__text"><span class="jr-portada__label">Semillas</span><h2>Caverzasi Ortín</h2><p>Sorgos, pasturas y megatérmicas</p><span class="jr-portada__cta">Ver semillas →</span></div>
+      </a>
+      <button type="button" class="jr-portada__card" data-brand="Zolid">
+        <div class="jr-portada__photo"><img src="./assets/portada-pala-zolid-final.jpg" alt="Pala cargadora ZOLID" decoding="async"></div>
+        <div class="jr-portada__text"><span class="jr-portada__label">Maquinaria</span><h2>Palas ZOLID</h2><p>Movimiento de materiales</p><span class="jr-portada__cta">Ver equipos →</span></div>
+      </button>
+      <button type="button" class="jr-portada__card" data-brand="XCMG">
+        <div class="jr-portada__photo"><img src="./assets/portada-pala-xcmg.jpg" alt="Pala cargadora XCMG LW300KN" decoding="async"></div>
+        <div class="jr-portada__text"><span class="jr-portada__label">Maquinaria</span><h2>Palas XCMG</h2><p>Equipos de carga</p><span class="jr-portada__cta">Ver equipos →</span></div>
+      </button>
+      <button type="button" class="jr-portada__card" data-brand="Tractores Zolid">
+        <div class="jr-portada__photo"><img src="./assets/portada-tractor-zolid.jpg" alt="Tractores ZOLID, Z220 en primer plano" decoding="async"></div>
+        <div class="jr-portada__text"><span class="jr-portada__label">Maquinaria</span><h2>Tractores ZOLID</h2><p>Diferentes potencias</p><span class="jr-portada__cta">Ver modelos →</span></div>
+      </button>
+      <button type="button" class="jr-portada__card" data-brand="Agro Chery">
+        <div class="jr-portada__photo"><img src="./assets/portada-tractor-agrochery.jpg" alt="Tractor Agro Chery RS2604C de 260 HP" decoding="async"></div>
+        <div class="jr-portada__text"><span class="jr-portada__label">Maquinaria</span><h2>Tractores Agro Chery</h2><p>Distribuidor oficial en San Luis</p><span class="jr-portada__cta">Ver modelos →</span></div>
+      </button>
+    </div>
+  </div>
+</section>
+<!-- ==================== BIOpm ==================== --> <section class="section" id="biopm" style="scroll-margin-top:100px" aria-labelledby="biopm-title"> <div class="section__inner"> <div class="section__header"> <div class="section__label">Nutrición vegetal</div> <h2 class="section__title" id="biopm-title">BIOpm: desde la semilla hasta el desarrollo del cultivo</h2> <p class="section__desc">Dos soluciones complementarias para acompañar la implantación, la nutrición y la respuesta de tus cultivos.</p> </div> <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:var(--space-6);align-items:stretch"> <article class="product-card" style="display:flex;flex-direction:column;overflow:hidden"> <div style="height:280px;background:#f4f7f9;display:grid;place-items:center;padding:16px"> <img src="./assets/biopm-start-pro-ficha.jpg" alt="Portada de la ficha técnica de BIOpm Start Pro" loading="lazy" decoding="async" style="height:100%;max-height:248px;width:auto;max-width:100%;object-fit:contain;border-radius:8px"> </div> <div class="product-card__body" style="flex:1;display:flex;flex-direction:column;gap:10px"> <span style="color:var(--color-text-muted);font-size:.85rem;font-weight:700">ANTES DE SEMBRAR · TRATAMIENTO DE SEMILLAS</span> <h3 class="product-card__title">BIOpm Start Pro</h3> <p class="product-card__desc">Bioestimulante fisiológico no microbiano para tratamiento de semillas, con aminoácidos libres, péptidos bioactivos e hierro orgánico. Formulado para favorecer una emergencia uniforme y el desarrollo de raíces.</p> <ul style="line-height:1.6;padding-left:1.2rem;color:var(--color-text)"> <li>Maíz, sorgo, soja, cereales y pasturas, según ficha técnica.</li> <li>Sin microorganismos vivos.</li> <li>Presentación comercial: 20 L.</li> </ul> <a href="https://wa.link/vapsor" target="_blank" rel="noopener noreferrer" class="btn btn--green" style="margin-top:auto;align-self:flex-start">Consultar por Start Pro</a> <small style="color:var(--color-text-muted)">Solicitá la ficha técnica y recomendaciones para tu cultivo.</small> </div> </article> <article class="product-card" style="display:flex;flex-direction:column;overflow:hidden"> <div style="height:280px;background:#fff;display:grid;place-items:center;padding:16px"> <img src="./assets/biopm-integral-pro.jpg" alt="Bidón de BIOpm Integral PRO Extensiva, presentación 20 litros" loading="lazy" decoding="async" width="600" height="600" style="height:100%;max-height:248px;width:auto;max-width:100%;object-fit:contain"> </div> <div class="product-card__body" style="flex:1;display:flex;flex-direction:column;gap:10px"> <span style="color:var(--color-text-muted);font-size:.85rem;font-weight:700">DURANTE EL CULTIVO · NUTRICIÓN Y BIOESTIMULACIÓN</span> <h3 class="product-card__title">BIOpm Integral Pro</h3> <p class="product-card__desc">Biofertilizante, bioestimulante y antiestrés. Aporta 22% de aminoácidos libres, nitrógeno, fósforo, potasio, magnesio y micronutrientes, según ficha técnica.</p> <ul style="line-height:1.6;padding-left:1.2rem;color:var(--color-text)"> <li>Complementa la fertilización de base; no la reemplaza.</li> <li>Formulado para acompañar el desarrollo del cultivo.</li> <li>Presentaciones comerciales: 20 L e IBC 1.000 L.</li> </ul> <a href="https://wa.link/vapsor" target="_blank" rel="noopener noreferrer" class="btn btn--green" style="margin-top:auto;align-self:flex-start">Consultar por Integral Pro</a> <small style="color:var(--color-text-muted)">Solicitá la ficha técnica y cotización.</small> </div> </article> </div> <p style="font-size:.85rem;color:var(--color-text-muted);margin:var(--space-6) auto 0;max-width:760px;text-align:center">Consultanos por disponibilidad. Los resultados dependen de las condiciones del cultivo y el manejo agronómico. Seguí las indicaciones de la ficha técnica.</p> </div> </section> <!-- ==================== PRODUCTOS ==================== -->
+  <section class="section" id="productos">
+    <div class="section__inner">
+      <div class="section__header reveal">
+        <div class="section__label">Productos</div>
+        <h2 class="section__title">Semillas, Fertilizantes e Inoculantes</h2>
+        <p class="section__desc">Insumos de primera calidad para maximizar el rendimiento de cada hectárea.</p>
+      </div>
+      <div class="products-grid">
+        <div class="product-card reveal" id="semillas-caverzasi" style="scroll-margin-top:100px">
+          <div class="product-card__visual product-card__visual--seeds">🌾</div>
+          <div class="product-card__body">
+            <h3 class="product-card__title">Semillas Caverzasi Ortín</h3>
+            <p class="product-card__desc">Sorgos graníferos y forrajeros, híbridos, pasturas, alfalfas y megatérmicas. Consultanos por variedades, presentaciones y disponibilidad de semillas.</p>
+            <a href="https://wa.link/vapsor" target="_blank" rel="noopener noreferrer" class="btn btn--green">Consultar precios</a>
+          </div>
+        </div>
+        <div class="product-card reveal">
+          <div class="product-card__visual product-card__visual--fertilizers">🧪</div>
+          <div class="product-card__body">
+            <h3 class="product-card__title">Fertilizantes</h3>
+            <p class="product-card__desc">MicroCanphos para soja y maíz, MicroFusión multielemental, Nitro30 con 90% de eficiencia en nitrógeno. Menor logística, mayor rendimiento.</p>
+            <a href="https://wa.link/vapsor" target="_blank" rel="noopener noreferrer" class="btn btn--green">Consultar precios</a>
+          </div>
+        </div>
+        <div class="product-card reveal">
+          <div class="product-card__visual product-card__visual--inoculants">🔬</div>
+          <div class="product-card__body">
+            <h3 class="product-card__title">Inoculantes</h3>
+            <p class="product-card__desc">Inoculantes biológicos para soja, alfalfa y leguminosas. Tecnología que potencia la fijación biológica de nitrógeno.</p>
+            <a href="https://wa.link/vapsor" target="_blank" rel="noopener noreferrer" class="btn btn--green">Consultar precios</a>
+          </div>
         </div>
       </div>
-      <div class="hero__cards">
-        <a href="#maquinaria" class="hero-card">
-          <div class="hero-card__icon">🚜</div>
-          <div class="hero-card__title">Maquinaria</div>
-          <div class="hero-card__desc">Tractores, palas y equipos</div>
-        </a>
-        <a href="#productos" class="hero-card">
-          <div class="hero-card__icon">🌾</div>
-          <div class="hero-card__title">Insumos</div>
-          <div class="hero-card__desc">Semillas y fertilizantes</div>
-        </a>
-        <a href="#servicios" class="hero-card">
-          <div class="hero-card__icon">⚙️</div>
-          <div class="hero-card__title">Servicios</div>
-          <div class="hero-card__desc">Siembra y forraje</div>
-        </a>
-        <a href="#hacienda" class="hero-card">
-          <div class="hero-card__icon">🐄</div>
-          <div class="hero-card__title">Hacienda</div>
-          <div class="hero-card__desc">Compra, venta y consignación</div>
-        </a>
+    </div>
+  </section>
+
+  <!-- ==================== MAQUINARIA ==================== -->
+  <section class="section section--alt" id="maquinaria">
+    <div class="section__inner">
+      <div class="section__header reveal">
+        <div class="section__label">Maquinaria Agrícola</div>
+        <h2 class="section__title">Equipamiento para cada necesidad</h2>
+        <p class="section__desc">Distribuidor oficial de Tractores Agro Chery para toda la provincia de San Luis. Línea completa de 25 a 265 HP.</p>
+      </div>
+
+      <div class="machinery-showcase reveal">
+        <div class="machinery-visual">
+          <div class="carousel" id="tractorCarousel">
+            <div class="carousel__track">
+              <div class="carousel__slide active">
+                <img src="./assets/chery-220.jpg" alt="Tractor Agro Chery 2204G - 220 HP" width="1200" height="900" loading="lazy" decoding="async">
+                <div class="carousel__caption">Agro Chery 2204G — 220 HP</div>
+              </div>
+              <div class="carousel__slide">
+                <img src="./assets/chery-240.jpg" alt="Tractor Agro Chery 240 HP" width="172" height="148" loading="lazy" decoding="async">
+                <div class="carousel__caption">Agro Chery — 240 HP</div>
+              </div>
+              <div class="carousel__slide">
+                <img src="./assets/chery-180.jpg" alt="Tractor Agro Chery 180 HP" width="259" height="194" loading="lazy" decoding="async">
+                <div class="carousel__caption">Agro Chery — 180 HP</div>
+              </div>
+              <div class="carousel__slide">
+                <img src="./assets/chery-100.jpg" alt="Tractor Agro Chery 100 HP" width="300" height="300" loading="lazy" decoding="async">
+                <div class="carousel__caption">Agro Chery — 100 HP</div>
+              </div>
+              <div class="carousel__slide">
+                <img src="./assets/chery-90.jpg" alt="Tractor Agro Chery 90 HP" width="300" height="300" loading="lazy" decoding="async">
+                <div class="carousel__caption">Agro Chery — 90 HP</div>
+              </div>
+            </div>
+            <button class="carousel__btn carousel__btn--prev" aria-label="Foto anterior">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <button class="carousel__btn carousel__btn--next" aria-label="Foto siguiente">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 6 15 12 9 18"/></svg>
+            </button>
+            <div class="carousel__dots">
+              <button class="carousel__dot active" aria-label="Ir a foto 1"></button>
+              <button class="carousel__dot" aria-label="Ir a foto 2"></button>
+              <button class="carousel__dot" aria-label="Ir a foto 3"></button>
+              <button class="carousel__dot" aria-label="Ir a foto 4"></button>
+              <button class="carousel__dot" aria-label="Ir a foto 5"></button>
+            </div>
+          </div>
+        </div>
+        <div class="machinery-info">
+          <div class="machinery-info__badge">Distribuidor Oficial</div>
+          <h3 class="machinery-info__title">Tractores Agro Chery</h3>
+          <p class="machinery-info__desc">Línea completa de 25 a 265 HP con tecnología Perkins. Más de 5.000 tractores comercializados en Argentina. Servicio post venta y repuestos con stock permanente.</p>
+          <ul class="machinery-list" role="list">
+            <li>Livianos y parqueros: RA250 (25 HP), RD300/304 (30 HP)</li>
+            <li>Agrícolas: RK504 (58 HP), RK754 (75 HP), RK904 (90 HP)</li>
+            <li>Media potencia: RC1004 (105 HP), RC1204 (125 HP), RC1404 (140 HP)</li>
+            <li>Alta potencia: RS1604 (160 HP), RS1804 (180 HP), RS2004 (210 HP)</li>
+            <li>Máxima potencia: RS2204 (220 HP), RS2404 (245 HP), 265 HP</li>
+            <li>Viñateros y fruteros: RD404, RD504, RK604</li>
+            <li>Financiación disponible — Entrega con mínimo anticipo</li>
+          </ul>
+          <a href="https://wa.link/vapsor" target="_blank" rel="noopener noreferrer" class="btn btn--green">Pedir cotización</a>
+        </div>
+      </div>
+
+      <div style="margin-top: var(--space-12);">
+              <div style="margin-top: var(--space-12);">
+        <h3 style="font-family: var(--font-display); font-size: var(--text-lg); font-weight: 700; margin-bottom: var(--space-6); text-align: center;" class="reveal">Tractores</h3>
+        <div class="parts-grid reveal">
+          <div class="part-card brand-clickable" data-brand="Agro Chery" role="button" tabindex="0">
+            <div class="part-card__icon">🚜</div>
+            <h4 class="part-card__title">Agro Chery</h4>
+            <p class="part-card__desc">Linea completa 25 a 265 HP con tecnologia Perkins. Distribuidor oficial para San Luis.</p>
+            <span class="brand-view-photos">📷 Ver fotos</span>
+          </div>
+          <div class="part-card brand-clickable" data-brand="Tractores Zolid" role="button" tabindex="0">
+            <div class="part-card__icon">🚜</div>
+            <h4 class="part-card__title">Tractores Zolid</h4>
+            <p class="part-card__desc">Z1104, Z150, Z220, Z1804 y mas. Potencia y tecnologia moderna para el campo.</p>
+            <span class="brand-view-photos">📷 Ver fotos</span>
+          </div>
+        </div>
+      </div>
+        <h3 style="font-family: var(--font-display); font-size: var(--text-lg); font-weight: 700; margin-bottom: var(--space-6); text-align: center;" class="reveal">Implementos y Marcas Disponibles</h3>
+        <div class="parts-grid reveal">
+          <div class="part-card"><div class="part-card__icon">&#9881;&#65039;</div><h4 class="part-card__title">Grosspal</h4><p class="part-card__desc">Implementos de fabricacion nacional.</p></div>
+          <div class="part-card"><div class="part-card__icon">&#128295;</div><h4 class="part-card__title">Baldan / BIA</h4><p class="part-card__desc">Arados y equipos de labranza.</p></div>
+          <div class="part-card"><div class="part-card__icon">&#127959;&#65039;</div><h4 class="part-card__title">Palas Frontales Oberto</h4><p class="part-card__desc">Palas frontales para tractores.</p></div>
+          <div class="part-card brand-clickable" data-brand="XCMG" role="button" tabindex="0"><div class="part-card__icon">&#128679;</div><h4 class="part-card__title">XCMG</h4><p class="part-card__desc">Maquinaria de construccion y agricola de clase mundial.</p><span class="brand-view-photos">&#128247; Ver fotos</span></div>
+          <div class="part-card brand-clickable" data-brand="Zolid" role="button" tabindex="0"><div class="part-card__icon">&#128297;</div><h4 class="part-card__title">Zolid</h4><p class="part-card__desc">Herramientas de alta durabilidad.</p><span class="brand-view-photos">&#127760; Ver catalogo</span></div>
+          <div class="part-card brand-clickable" data-brand="FEBRA" role="button" tabindex="0"><div class="part-card__icon">&#127807;</div><h4 class="part-card__title">FEBRA</h4><p class="part-card__desc">Implementos agricolas nacionales.</p><span class="brand-view-photos">&#127760; Ver catalogo</span></div>
+          <div class="part-card brand-clickable" data-brand="TOOLKING" role="button" tabindex="0"><div class="part-card__icon">&#128736;&#65039;</div><h4 class="part-card__title">TOOLKING</h4><p class="part-card__desc">Herramientas para el productor.</p><span class="brand-view-photos">&#127760; Ver catalogo</span></div>
+          <div class="part-card brand-clickable" data-brand="JyM MORO" role="button" tabindex="0"><div class="part-card__icon">&#128668;</div><h4 class="part-card__title">JyM MORO</h4><p class="part-card__desc">Implementos de fabricacion argentina.</p><span class="brand-view-photos">&#128247; Ver fotos</span></div>
+          <div class="part-card brand-clickable" data-brand="AGROFENIX" role="button" tabindex="0"><div class="part-card__icon">&#127806;</div><h4 class="part-card__title">AGROFENIX</h4><p class="part-card__desc">Acoplados, montajes y tolvas.</p><span class="brand-view-photos">&#128247; Ver fotos</span></div>
+          <div class="part-card brand-clickable" data-brand="CELE" role="button" tabindex="0"><div class="part-card__icon">&#9889;</div><h4 class="part-card__title">CELE</h4><p class="part-card__desc">Equipos electricos para el agro.</p><span class="brand-view-photos">&#127760; Ver catalogo</span></div>
+          <div class="part-card brand-clickable" data-brand="FABRINOR" role="button" tabindex="0"><div class="part-card__icon">&#127981;</div><h4 class="part-card__title">FABRINOR</h4><p class="part-card__desc">Escarificadores y gruas desde Armstrong.</p><span class="brand-view-photos">&#128247; Ver fotos</span></div>
+          <div class="part-card brand-clickable" data-brand="ROTORPLAST" role="button" tabindex="0"><div class="part-card__icon">&#128260;</div><h4 class="part-card__title">ROTORPLAST</h4><p class="part-card__desc">Tanques plasticos y silos.</p><span class="brand-view-photos">&#128247; Ver fotos</span></div>
+          <div class="part-card brand-clickable" data-brand="ASCANELLI" role="button" tabindex="0"><div class="part-card__icon">&#127807;</div><h4 class="part-card__title">ASCANELLI</h4><p class="part-card__desc">Tolvas, sembradoras y mixers. +60 anos.</p><span class="brand-view-photos">&#128247; Ver fotos</span></div>
+          <div class="part-card brand-clickable" data-brand="COMOFRA" role="button" tabindex="0"><div class="part-card__icon">&#128167;</div><h4 class="part-card__title">COMOFRA</h4><p class="part-card__desc">Maquinaria agricola con +60 anos.</p><span class="brand-view-photos">&#127760; Ver catalogo</span></div>
+          <div class="part-card brand-clickable" data-brand="AKRON" role="button" tabindex="0"><div class="part-card__icon">&#127942;</div><h4 class="part-card__title">AKRON</h4><p class="part-card__desc">Tolvas GranMax y embolsadoras.</p><span class="brand-view-photos">&#127760; Ver catalogo</span></div>
+        </div>
       </div>
     </div>
   </section>
@@ -322,149 +510,6 @@
         <div class="brand-item brand-clickable" data-brand="ASCANELLI" role="button" tabindex="0"><div class="brand-item__icon">AS</div><div class="brand-item__name">ASCANELLI</div></div>
         <div class="brand-item brand-clickable" data-brand="COMOFRA" role="button" tabindex="0"><div class="brand-item__icon">CF</div><div class="brand-item__name">COMOFRA</div></div>
         <div class="brand-item brand-clickable" data-brand="AKRON" role="button" tabindex="0"><div class="brand-item__icon">AK</div><div class="brand-item__name">AKRON</div></div> <a href="#biopm" class="brand-item" style="text-decoration:none;color:inherit"><div class="brand-item__icon">BP</div><div class="brand-item__name">BIOpm</div></a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== PRODUCTOS ==================== -->
-  <section class="section" id="productos">
-    <div class="section__inner">
-      <div class="section__header reveal">
-        <div class="section__label">Productos</div>
-        <h2 class="section__title">Semillas, Fertilizantes e Inoculantes</h2>
-        <p class="section__desc">Insumos de primera calidad para maximizar el rendimiento de cada hectárea.</p>
-      </div>
-      <div class="products-grid">
-        <div class="product-card reveal">
-          <div class="product-card__visual product-card__visual--seeds">🌾</div>
-          <div class="product-card__body">
-            <h3 class="product-card__title">Semillas</h3>
-            <p class="product-card__desc">Maíz, sorgo, soja y pasturas. Variedades seleccionadas y adaptadas a la zona de San Luis para garantizar el mejor stand de plantas.</p>
-            <a href="https://wa.link/vapsor" target="_blank" rel="noopener noreferrer" class="btn btn--green">Consultar precios</a>
-          </div>
-        </div>
-        <div class="product-card reveal">
-          <div class="product-card__visual product-card__visual--fertilizers">🧪</div>
-          <div class="product-card__body">
-            <h3 class="product-card__title">Fertilizantes</h3>
-            <p class="product-card__desc">MicroCanphos para soja y maíz, MicroFusión multielemental, Nitro30 con 90% de eficiencia en nitrógeno. Menor logística, mayor rendimiento.</p>
-            <a href="https://wa.link/vapsor" target="_blank" rel="noopener noreferrer" class="btn btn--green">Consultar precios</a>
-          </div>
-        </div>
-        <div class="product-card reveal">
-          <div class="product-card__visual product-card__visual--inoculants">🔬</div>
-          <div class="product-card__body">
-            <h3 class="product-card__title">Inoculantes</h3>
-            <p class="product-card__desc">Inoculantes biológicos para soja, alfalfa y leguminosas. Tecnología que potencia la fijación biológica de nitrógeno.</p>
-            <a href="https://wa.link/vapsor" target="_blank" rel="noopener noreferrer" class="btn btn--green">Consultar precios</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== BIOpm ==================== --> <section class="section" id="biopm" style="scroll-margin-top:100px" aria-labelledby="biopm-title"> <div class="section__inner"> <div class="section__header"> <div class="section__label">Nutrición vegetal</div> <h2 class="section__title" id="biopm-title">BIOpm: desde la semilla hasta el desarrollo del cultivo</h2> <p class="section__desc">Dos soluciones complementarias para acompañar la implantación, la nutrición y la respuesta de tus cultivos.</p> </div> <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:var(--space-6);align-items:stretch"> <article class="product-card" style="display:flex;flex-direction:column;overflow:hidden"> <div style="height:280px;background:#f4f7f9;display:grid;place-items:center;padding:16px"> <img src="./assets/biopm-start-pro-ficha.jpg" alt="Portada de la ficha técnica de BIOpm Start Pro" loading="lazy" decoding="async" style="height:100%;max-height:248px;width:auto;max-width:100%;object-fit:contain;border-radius:8px"> </div> <div class="product-card__body" style="flex:1;display:flex;flex-direction:column;gap:10px"> <span style="color:var(--color-text-muted);font-size:.85rem;font-weight:700">ANTES DE SEMBRAR · TRATAMIENTO DE SEMILLAS</span> <h3 class="product-card__title">BIOpm Start Pro</h3> <p class="product-card__desc">Bioestimulante fisiológico no microbiano para tratamiento de semillas, con aminoácidos libres, péptidos bioactivos e hierro orgánico. Formulado para favorecer una emergencia uniforme y el desarrollo de raíces.</p> <ul style="line-height:1.6;padding-left:1.2rem;color:var(--color-text)"> <li>Maíz, sorgo, soja, cereales y pasturas, según ficha técnica.</li> <li>Sin microorganismos vivos.</li> <li>Presentación comercial: 20 L.</li> </ul> <a href="https://wa.link/vapsor" target="_blank" rel="noopener noreferrer" class="btn btn--green" style="margin-top:auto;align-self:flex-start">Consultar por Start Pro</a> <small style="color:var(--color-text-muted)">Solicitá la ficha técnica y recomendaciones para tu cultivo.</small> </div> </article> <article class="product-card" style="display:flex;flex-direction:column;overflow:hidden"> <div style="height:280px;background:#fff;display:grid;place-items:center;padding:16px"> <img src="./assets/biopm-integral-pro.jpg" alt="Bidón de BIOpm Integral PRO Extensiva, presentación 20 litros" loading="lazy" decoding="async" width="600" height="600" style="height:100%;max-height:248px;width:auto;max-width:100%;object-fit:contain"> </div> <div class="product-card__body" style="flex:1;display:flex;flex-direction:column;gap:10px"> <span style="color:var(--color-text-muted);font-size:.85rem;font-weight:700">DURANTE EL CULTIVO · NUTRICIÓN Y BIOESTIMULACIÓN</span> <h3 class="product-card__title">BIOpm Integral Pro</h3> <p class="product-card__desc">Biofertilizante, bioestimulante y antiestrés. Aporta 22% de aminoácidos libres, nitrógeno, fósforo, potasio, magnesio y micronutrientes, según ficha técnica.</p> <ul style="line-height:1.6;padding-left:1.2rem;color:var(--color-text)"> <li>Complementa la fertilización de base; no la reemplaza.</li> <li>Formulado para acompañar el desarrollo del cultivo.</li> <li>Presentaciones comerciales: 20 L e IBC 1.000 L.</li> </ul> <a href="https://wa.link/vapsor" target="_blank" rel="noopener noreferrer" class="btn btn--green" style="margin-top:auto;align-self:flex-start">Consultar por Integral Pro</a> <small style="color:var(--color-text-muted)">Solicitá la ficha técnica y cotización.</small> </div> </article> </div> <p style="font-size:.85rem;color:var(--color-text-muted);margin:var(--space-6) auto 0;max-width:760px;text-align:center">Consultanos por disponibilidad. Los resultados dependen de las condiciones del cultivo y el manejo agronómico. Seguí las indicaciones de la ficha técnica.</p> </div> </section> <!-- ==================== MAQUINARIA ==================== -->
-  <section class="section section--alt" id="maquinaria">
-    <div class="section__inner">
-      <div class="section__header reveal">
-        <div class="section__label">Maquinaria Agrícola</div>
-        <h2 class="section__title">Equipamiento para cada necesidad</h2>
-        <p class="section__desc">Distribuidor oficial de Tractores Agro Chery para toda la provincia de San Luis. Línea completa de 25 a 265 HP.</p>
-      </div>
-
-      <div class="machinery-showcase reveal">
-        <div class="machinery-visual">
-          <div class="carousel" id="tractorCarousel">
-            <div class="carousel__track">
-              <div class="carousel__slide active">
-                <img src="./assets/chery-220.jpg" alt="Tractor Agro Chery 2204G - 220 HP" width="1200" height="900" loading="lazy" decoding="async">
-                <div class="carousel__caption">Agro Chery 2204G — 220 HP</div>
-              </div>
-              <div class="carousel__slide">
-                <img src="./assets/chery-240.jpg" alt="Tractor Agro Chery 240 HP" width="172" height="148" loading="lazy" decoding="async">
-                <div class="carousel__caption">Agro Chery — 240 HP</div>
-              </div>
-              <div class="carousel__slide">
-                <img src="./assets/chery-180.jpg" alt="Tractor Agro Chery 180 HP" width="259" height="194" loading="lazy" decoding="async">
-                <div class="carousel__caption">Agro Chery — 180 HP</div>
-              </div>
-              <div class="carousel__slide">
-                <img src="./assets/chery-100.jpg" alt="Tractor Agro Chery 100 HP" width="300" height="300" loading="lazy" decoding="async">
-                <div class="carousel__caption">Agro Chery — 100 HP</div>
-              </div>
-              <div class="carousel__slide">
-                <img src="./assets/chery-90.jpg" alt="Tractor Agro Chery 90 HP" width="300" height="300" loading="lazy" decoding="async">
-                <div class="carousel__caption">Agro Chery — 90 HP</div>
-              </div>
-            </div>
-            <button class="carousel__btn carousel__btn--prev" aria-label="Foto anterior">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
-            </button>
-            <button class="carousel__btn carousel__btn--next" aria-label="Foto siguiente">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 6 15 12 9 18"/></svg>
-            </button>
-            <div class="carousel__dots">
-              <button class="carousel__dot active" aria-label="Ir a foto 1"></button>
-              <button class="carousel__dot" aria-label="Ir a foto 2"></button>
-              <button class="carousel__dot" aria-label="Ir a foto 3"></button>
-              <button class="carousel__dot" aria-label="Ir a foto 4"></button>
-              <button class="carousel__dot" aria-label="Ir a foto 5"></button>
-            </div>
-          </div>
-        </div>
-        <div class="machinery-info">
-          <div class="machinery-info__badge">Distribuidor Oficial</div>
-          <h3 class="machinery-info__title">Tractores Agro Chery</h3>
-          <p class="machinery-info__desc">Línea completa de 25 a 265 HP con tecnología Perkins. Más de 5.000 tractores comercializados en Argentina. Servicio post venta y repuestos con stock permanente.</p>
-          <ul class="machinery-list" role="list">
-            <li>Livianos y parqueros: RA250 (25 HP), RD300/304 (30 HP)</li>
-            <li>Agrícolas: RK504 (58 HP), RK754 (75 HP), RK904 (90 HP)</li>
-            <li>Media potencia: RC1004 (105 HP), RC1204 (125 HP), RC1404 (140 HP)</li>
-            <li>Alta potencia: RS1604 (160 HP), RS1804 (180 HP), RS2004 (210 HP)</li>
-            <li>Máxima potencia: RS2204 (220 HP), RS2404 (245 HP), 265 HP</li>
-            <li>Viñateros y fruteros: RD404, RD504, RK604</li>
-            <li>Financiación disponible — Entrega con mínimo anticipo</li>
-          </ul>
-          <a href="https://wa.link/vapsor" target="_blank" rel="noopener noreferrer" class="btn btn--green">Pedir cotización</a>
-        </div>
-      </div>
-
-      <div style="margin-top: var(--space-12);">
-              <div style="margin-top: var(--space-12);">
-        <h3 style="font-family: var(--font-display); font-size: var(--text-lg); font-weight: 700; margin-bottom: var(--space-6); text-align: center;" class="reveal">Tractores</h3>
-        <div class="parts-grid reveal">
-          <div class="part-card brand-clickable" data-brand="Agro Chery" role="button" tabindex="0">
-            <div class="part-card__icon">🚜</div>
-            <h4 class="part-card__title">Agro Chery</h4>
-            <p class="part-card__desc">Linea completa 25 a 265 HP con tecnologia Perkins. Distribuidor oficial para San Luis.</p>
-            <span class="brand-view-photos">📷 Ver fotos</span>
-          </div>
-          <div class="part-card brand-clickable" data-brand="Tractores Zolid" role="button" tabindex="0">
-            <div class="part-card__icon">🚜</div>
-            <h4 class="part-card__title">Tractores Zolid</h4>
-            <p class="part-card__desc">Z1104, Z150, Z220, Z1804 y mas. Potencia y tecnologia moderna para el campo.</p>
-            <span class="brand-view-photos">📷 Ver fotos</span>
-          </div>
-        </div>
-      </div>
-        <h3 style="font-family: var(--font-display); font-size: var(--text-lg); font-weight: 700; margin-bottom: var(--space-6); text-align: center;" class="reveal">Implementos y Marcas Disponibles</h3>
-        <div class="parts-grid reveal">
-          <div class="part-card"><div class="part-card__icon">&#9881;&#65039;</div><h4 class="part-card__title">Grosspal</h4><p class="part-card__desc">Implementos de fabricacion nacional.</p></div>
-          <div class="part-card"><div class="part-card__icon">&#128295;</div><h4 class="part-card__title">Baldan / BIA</h4><p class="part-card__desc">Arados y equipos de labranza.</p></div>
-          <div class="part-card"><div class="part-card__icon">&#127959;&#65039;</div><h4 class="part-card__title">Palas Frontales Oberto</h4><p class="part-card__desc">Palas frontales para tractores.</p></div>
-          <div class="part-card brand-clickable" data-brand="XCMG" role="button" tabindex="0"><div class="part-card__icon">&#128679;</div><h4 class="part-card__title">XCMG</h4><p class="part-card__desc">Maquinaria de construccion y agricola de clase mundial.</p><span class="brand-view-photos">&#128247; Ver fotos</span></div>
-          <div class="part-card brand-clickable" data-brand="Zolid" role="button" tabindex="0"><div class="part-card__icon">&#128297;</div><h4 class="part-card__title">Zolid</h4><p class="part-card__desc">Herramientas de alta durabilidad.</p><span class="brand-view-photos">&#127760; Ver catalogo</span></div>
-          <div class="part-card brand-clickable" data-brand="FEBRA" role="button" tabindex="0"><div class="part-card__icon">&#127807;</div><h4 class="part-card__title">FEBRA</h4><p class="part-card__desc">Implementos agricolas nacionales.</p><span class="brand-view-photos">&#127760; Ver catalogo</span></div>
-          <div class="part-card brand-clickable" data-brand="TOOLKING" role="button" tabindex="0"><div class="part-card__icon">&#128736;&#65039;</div><h4 class="part-card__title">TOOLKING</h4><p class="part-card__desc">Herramientas para el productor.</p><span class="brand-view-photos">&#127760; Ver catalogo</span></div>
-          <div class="part-card brand-clickable" data-brand="JyM MORO" role="button" tabindex="0"><div class="part-card__icon">&#128668;</div><h4 class="part-card__title">JyM MORO</h4><p class="part-card__desc">Implementos de fabricacion argentina.</p><span class="brand-view-photos">&#128247; Ver fotos</span></div>
-          <div class="part-card brand-clickable" data-brand="AGROFENIX" role="button" tabindex="0"><div class="part-card__icon">&#127806;</div><h4 class="part-card__title">AGROFENIX</h4><p class="part-card__desc">Acoplados, montajes y tolvas.</p><span class="brand-view-photos">&#128247; Ver fotos</span></div>
-          <div class="part-card brand-clickable" data-brand="CELE" role="button" tabindex="0"><div class="part-card__icon">&#9889;</div><h4 class="part-card__title">CELE</h4><p class="part-card__desc">Equipos electricos para el agro.</p><span class="brand-view-photos">&#127760; Ver catalogo</span></div>
-          <div class="part-card brand-clickable" data-brand="FABRINOR" role="button" tabindex="0"><div class="part-card__icon">&#127981;</div><h4 class="part-card__title">FABRINOR</h4><p class="part-card__desc">Escarificadores y gruas desde Armstrong.</p><span class="brand-view-photos">&#128247; Ver fotos</span></div>
-          <div class="part-card brand-clickable" data-brand="ROTORPLAST" role="button" tabindex="0"><div class="part-card__icon">&#128260;</div><h4 class="part-card__title">ROTORPLAST</h4><p class="part-card__desc">Tanques plasticos y silos.</p><span class="brand-view-photos">&#128247; Ver fotos</span></div>
-          <div class="part-card brand-clickable" data-brand="ASCANELLI" role="button" tabindex="0"><div class="part-card__icon">&#127807;</div><h4 class="part-card__title">ASCANELLI</h4><p class="part-card__desc">Tolvas, sembradoras y mixers. +60 anos.</p><span class="brand-view-photos">&#128247; Ver fotos</span></div>
-          <div class="part-card brand-clickable" data-brand="COMOFRA" role="button" tabindex="0"><div class="part-card__icon">&#128167;</div><h4 class="part-card__title">COMOFRA</h4><p class="part-card__desc">Maquinaria agricola con +60 anos.</p><span class="brand-view-photos">&#127760; Ver catalogo</span></div>
-          <div class="part-card brand-clickable" data-brand="AKRON" role="button" tabindex="0"><div class="part-card__icon">&#127942;</div><h4 class="part-card__title">AKRON</h4><p class="part-card__desc">Tolvas GranMax y embolsadoras.</p><span class="brand-view-photos">&#127760; Ver catalogo</span></div>
-        </div>
       </div>
     </div>
   </section>
@@ -778,5 +823,6 @@
   <div class="brand-modal-overlay" id="brandModal" role="dialog" aria-modal="true"><div class="brand-modal"><div class="brand-modal__header"><div class="brand-modal__title" id="brandModalTitle"></div><button class="brand-modal__close" id="brandModalClose" aria-label="Cerrar"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div><div id="brandModalGallery"></div><div class="brand-modal__body"><p class="brand-modal__desc" id="brandModalDesc"></p><a class="btn btn--green" id="brandModalWebsite" href="#" target="_blank" rel="noopener noreferrer">Ver sitio oficial</a></div></div></div>
   <script>
   (function(){var D={'XCMG':{desc:'Palas cargadoras XC958 (3m3, 220HP), LW300KN (2m3, 125HP) y mas. Excavadoras, gruas y compactadores para Argentina.',website:'https://xcmglatam.com.ar/',images:['https://static2.aastatic.com.ar/files/variants/1200/2c76425ebe0f43ff9ffc51b687e70236.jpg','https://static2.aastatic.com.ar/files/variants/500/eb17b0f807374315be26064b4fdd29f9.jpg','https://static2.aastatic.com.ar/files/variants/1200/09599970d38a489fb81536a8898c64c5.jpg','https://static2.aastatic.com.ar/files/variants/500/b3fc962161e048f9ae3f3cf51ab6cc00.jpg','https://static2.aastatic.com.ar/files/variants/500/3e1f97aa8cd9405f981e799447b0f61c.jpg','https://plum-wolverine-751897.hostingersite.com/wp-content/uploads/2025/08/excavadora.jpg','https://plum-wolverine-751897.hostingersite.com/wp-content/uploads/2025/08/GRUA.jpg']},'Zolid':{desc:'Tractores Z1104, Z150, Z220, Z1804 y palas cargadoras 930D y 910D. Maquinaria moderna para el campo argentino.',website:'https://www.agroads.com.ar/seccion.asp?buscar=zolid',images:['https://static2.aastatic.com.ar/files/variants/1200/9b06938148404c889f8a1989e7f8b861.jpg','https://static2.aastatic.com.ar/files/variants/500/66a2d411f4b94e209113f64665d42b41.jpg','https://static2.aastatic.com.ar/files/variants/500/3dc6a0de6dda4e479b50096133927f52.jpg','https://static2.aastatic.com.ar/files/variants/500/7c110b0e372b4f7680d8c99fca4f10d8.jpg','https://static2.aastatic.com.ar/files/variants/500/b4135a3548464b248bc2ddbe7e8c00e3.jpg']},'Tractores Zolid':{desc:'Linea completa de tractores Zolid: Z1104, Z150, Z220, Z1804 y mas. Potencia y tecnologia para el campo argentino.',website:'https://www.agroads.com.ar/seccion.asp?buscar=zolid+tractor',images:['https://jragroservicios.com.ar/assets/zolid-tractor-1.jpg','https://jragroservicios.com.ar/assets/zolid-tractor-2.jpg','https://jragroservicios.com.ar/assets/zolid-tractor-3.jpg','https://jragroservicios.com.ar/assets/zolid-tractor-4.jpg']},'FEBRA':{desc:'Tecnologia en maquinarias e implementos para los suelos argentinos.',website:'https://febra.com.ar/',images:[]},'TOOLKING':{desc:'Pala cargadora TK930 (1m3, 80HP), TK938, TK946 y autoelevadores para el campo argentino.',website:'https://www.agroads.com.ar/seccion.asp?marca=1938&subcat=125',images:['https://static2.aastatic.com.ar/files/variants/1200/cb5b392857f042a39b53559d5050fb25.jpg','https://static2.aastatic.com.ar/files/variants/500/8e0879439f404962aa4c1f2154bdfea4.jpg','https://static2.aastatic.com.ar/files/variants/500/a42f585a3d5b447abf3757b9b6ab9295.jpg','https://static2.aastatic.com.ar/files/variants/500/975878c0411a4658b364208dc3ff14eb.jpg','https://static2.aastatic.com.ar/files/variants/500/b1e92d7d6bd64c59a38bb6afdf747fb7.jpg']},'JyM MORO':{desc:'+25 anos fabricando rastras, rolos y tolvas desde Las Parejas, Santa Fe.',website:'https://moroimplementos.com.ar/',images:['https://moroimplementos.com.ar/wp-content/uploads/2025/06/empresa.jpg']},'AGROFENIX':{desc:'Acoplados taller, montajes autodescargables y tolvas para el campo argentino.',website:'https://agrofenix.com.ar/',images:['https://agrofenix.com.ar/wp-content/uploads/2022/10/taller-inicio-1024x683.jpg','https://agrofenix.com.ar/wp-content/uploads/2022/09/DSC_0020-scaled.jpg','https://agrofenix.com.ar/wp-content/uploads/2022/10/Montaje-25-TT-tipo-autodescargable-1-1-1024x768.jpeg','https://agrofenix.com.ar/wp-content/uploads/2022/10/montaje-inicio-1024x683.jpg','https://agrofenix.com.ar/wp-content/uploads/2022/10/tolva-1-1024x768.jpeg']},'CELE':{desc:'Sembradoras, rastras y controlador de malezas TREMOR. Fabricante argentino desde Armstrong, Santa Fe.',website:'https://www.celesa.com.ar/',images:['https://www.celesa.com.ar/themes/custom/cele/img/sembradoras-home.jpg','https://www.celesa.com.ar/themes/custom/cele/img/rastras-home.jpg','https://www.celesa.com.ar/themes/custom/cele/img/carousel_tremor/TREMOR-TIP.png','https://www.celesa.com.ar/themes/custom/cele/img/carousel/2.jpg','https://www.celesa.com.ar/themes/custom/cele/img/carousel/1.jpg']},'FABRINOR':{desc:'+35 anos fabricando escarificadores, rolos y gruas desde Armstrong, Santa Fe.',website:'https://fabrinorsa.com.ar/',images:['https://fabrinorsa.com.ar/wp-content/uploads/2022/05/fabrinor_grua_1.png','https://fabrinorsa.com.ar/wp-content/uploads/2021/05/IMG_20220523_152837748-270x290.jpg','https://fabrinorsa.com.ar/wp-content/uploads/2021/05/serv_chapas1-270x290.jpg','https://fabrinorsa.com.ar/wp-content/uploads/2021/05/thumbnail_IMG-2-270x290.jpg']},'ROTORPLAST':{desc:'Tanques plasticos, silos, comederos y equipos de almacenamiento para el campo.',website:'https://www.rotortanques.com/',images:['https://www.rotortanques.com/img/home-page/tanque-horizontal-plastico.png','https://www.rotortanques.com/img/home-page/tanque-vertical-plastico.png','https://www.rotortanques.com/img/home-page/silos-de-plastico.png','https://www.rotortanques.com/img/home-page/comederos-bebederos-plastico.png','https://www.rotortanques.com/img/home-page/equipos-de-riego.png']},'ASCANELLI':{desc:'+60 anos fabricando tolvas EVO, sembradoras RS5000 y mixers desde Rio Tercero, Cordoba.',website:'https://ascanellisa.com.ar/',images:['https://ascanellisa.com.ar/wp-content/uploads/2026/03/Evo-43-Tn.jpg','https://ascanellisa.com.ar/wp-content/uploads/2023/05/ascanelli_evo_43tn.png','https://ascanellisa.com.ar/wp-content/uploads/2024/02/sembradora_ascanelli_rs5000_portada.jpg','https://ascanellisa.com.ar/wp-content/uploads/2025/02/MIXER-SIMPLE-ASCANELLI-RS-1600-EVO.png','https://ascanellisa.com.ar/wp-content/uploads/2025/05/EMBOLSADORA-EVO-01.png']},'COMOFRA':{desc:'+60 anos fabricando maquinaria agricola para el campo argentino.',website:'https://maquinac.com/empresas/comofra/',images:[]},'AKRON':{desc:'Tolvas GranMax autodescargables, embolsadoras E9700H y extractoras desde San Francisco, Cordoba.',website:'https://akron.com.ar/',images:['https://afamac.com.ar/catalogo/wp-content/uploads/2022/12/AKRON-4-frente-2023.jpg','https://afamac.com.ar/catalogo/wp-content/uploads/2021/10/AKRON-productos-2021.jpg','https://afamac.com.ar/catalogo/wp-content/uploads/2017/12/Akron-equipos.jpg']},'Agro Chery':{desc:'Distribuidor oficial Tractores Agro Chery en San Luis. Linea completa 25 a 265 HP con tecnologia Perkins. Mas de 5.000 tractores en Argentina.',website:'https://wa.link/vapsor',images:['https://www.jragroservicios.com.ar/assets/chery-220.jpg','https://www.jragroservicios.com.ar/assets/chery-240.jpg','https://www.jragroservicios.com.ar/assets/chery-180.jpg','https://www.jragroservicios.com.ar/assets/chery-100.jpg','https://www.jragroservicios.com.ar/assets/chery-90.jpg']}};var cb=null,ci=0,ov=document.getElementById('brandModal'),tl=document.getElementById('brandModalTitle'),gl=document.getElementById('brandModalGallery'),dl=document.getElementById('brandModalDesc'),wl=document.getElementById('brandModalWebsite'),cl=document.getElementById('brandModalClose');function op(k){var d=D[k];if(!d)return;cb=k;ci=0;tl.textContent=k;dl.textContent=d.desc;wl.href=d.website;rn(d);ov.classList.add('open');document.body.style.overflow='hidden';}function rn(d){if(!d.images||!d.images.length){gl.innerHTML='<div class="brand-modal__no-photos"><span>&#127981;</span><p>Visita el sitio oficial para ver el catalogo.</p></div>';return;}var imgs=d.images,nav=imgs.length>1?'<button class="brand-modal__nav brand-modal__nav--prev" id="bP">&#9664;</button><button class="brand-modal__nav brand-modal__nav--next" id="bN">&#9654;</button>':'',th=imgs.length>1?'<div class="brand-modal__thumbs">'+imgs.map(function(s,i){return'<img class="brand-modal__thumb'+(i===0?' active':'')+''+'" src="'+s+'" data-i="'+i+'" loading="lazy">'}).join('')+'</div>':'';gl.innerHTML='<div class="brand-modal__gallery-wrap"><img class="brand-modal__main-img" id="bM" src="'+imgs[0]+'" loading="lazy">'+nav+'</div>'+th;gl.querySelectorAll('.brand-modal__thumb').forEach(function(t){t.onclick=function(){go(+this.dataset.i);};});var bp=document.getElementById('bP'),bn=document.getElementById('bN');if(bp){bp.onclick=function(){go((ci-1+imgs.length)%imgs.length);};}if(bn){bn.onclick=function(){go((ci+1)%imgs.length);};}}function go(i){ci=i;var m=document.getElementById('bM');if(m)m.src=D[cb].images[i];gl.querySelectorAll('.brand-modal__thumb').forEach(function(t,j){t.classList.toggle('active',j===i);});}function cl2(){ov.classList.remove('open');document.body.style.overflow='';cb=null;}cl.onclick=cl2;ov.onclick=function(e){if(e.target===ov)cl2();};document.addEventListener('keydown',function(e){if(e.key==='Escape')cl2();});document.querySelectorAll('[data-brand]').forEach(function(el){el.onclick=function(){op(this.dataset.brand);};});})();
-  </script><div class='eg-lb' id='egLb' onclick='egClose()'><span class='eg-lb-close'>&times;</span><img id='egLbImg' src='' alt=''></div><script>function egOpen(el){document.getElementById('egLbImg').src=el.querySelector('img').src;document.getElementById('egLb').classList.add('open');}function egClose(){document.getElementById('egLb').classList.remove('open');}document.addEventListener('keydown',function(e){if(e.key==='Escape')egClose();});</script></body>
+  </script><div class='eg-lb' id='egLb' onclick='egClose()'><span class='eg-lb-close'>&times;</span><img id='egLbImg' src='' alt=''></div><script>function egOpen(el){document.getElementById('egLbImg').src=el.querySelector('img').src;document.getElementById('egLb').classList.add('open');}function egClose(){document.getElementById('egLb').classList.remove('open');}document.addEventListener('keydown',function(e){if(e.key==='Escape')egClose();});</script><script>(function(){var hero=document.getElementById("inicio");if(hero&&"IntersectionObserver" in window){document.body.classList.add("jr-portada-en-vista");new IntersectionObserver(function(entries){document.body.classList.toggle("jr-portada-en-vista",entries[0].isIntersecting);},{threshold:0}).observe(hero);}})();</script>
+</body>
 </html>
